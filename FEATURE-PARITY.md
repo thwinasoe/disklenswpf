@@ -38,11 +38,11 @@ Version 1.0.2: Investigate is a separate tab. Recent large files uses >=1 MB and
 
 Version 1.0.4: prepared bound statements and <=128-entry/1-MiB binary worker frames reduce scan overhead; compiled query matchers and SQL candidate filters preserve Unicode/wildcard semantics. Superseded searches cancel. See PERFORMANCE-1.0.4.md for physical-fixture measurements; no full-drive speed claim.
 
-Version 1.0.5: What changed reloads saved history, normalizes location/volume identity and compares timestamp instants. Verified against existing saved snapshots, plus actual WPF stale-history regression. See CHANGELOG-1.0.5.md.
+Version 1.0.5: What changed reloads saved history, normalizes location/volume identity and compares timestamp instants. Verified against three existing C: snapshots (6,014 changes), plus actual WPF stale-history regression. See CHANGELOG-1.0.5.md.
 
 Version 1.0.6: deterministic folder map palette, category-based file colours and explanatory legend; drive discovery publication marshalled to UI Dispatcher. Background-thread regression and dark/light map renders passed.
 
-Version 1.0.7: actual WPF investigation verified against saved snapshot indexes; visible version and direct comparison launch help distinguish old windows.
+Version 1.0.7: actual WPF investigation verified against saved C: indexes (6,014 changes, 1,000 rows); visible version and direct comparison launch help distinguish old windows.
 
 Version 1.0.8: animated investigation progress bound to current request lifecycle; pending/completed/navigation states verified in actual WPF.
 
